@@ -32,7 +32,7 @@ This gives output like this:
 
 ## Java with the same functionality as webscripts
 
-Example create a java service that can be used to upload an avatar
+Example create a java service that can be used to upload an avatar. This is normally done by a number of webscripts.
 
     {
         "beans": {
@@ -44,3 +44,12 @@ Example create a java service that can be used to upload an avatar
                 }
         }
     }
+
+Gives output
+
+    You need to check: /templates/webscripts/org/alfresco/slingshot/profile/uploadavatar.post.js
+    Implementation in bean:avatarService defined in ../my-alfresco-extensions/wrighting-platform-amp/src/main/resources/alfresco/module/cggh-ldap-platform-amp/context/service-context.xml
+    Old file:alfresco/alfresco-open-mirror/5.0.d/repo/root/projects/remote-api/config/alfresco/templates/webscripts/org/alfresco/slingshot/profile/uploadavatar.post.js
+    New file:alfresco/alfresco-open-mirror/5.1.g/share/share-services/src/main/resources/alfresco/templates/webscripts/org/alfresco/slingshot/profile/uploadavatar.post.js
+
+    diff output
