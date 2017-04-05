@@ -53,3 +53,16 @@ Gives output
     New file:alfresco/alfresco-open-mirror/5.1.g/share/share-services/src/main/resources/alfresco/templates/webscripts/org/alfresco/slingshot/profile/uploadavatar.post.js
 
     diff output
+
+## Aspects
+
+You can list the classes to which the aspect applies.
+```
+    "aspects": {
+        "BuildPerson.aj": {
+            "classes": [
+                "org.alfresco.repo.web.scripts.discussion.AbstractDiscussionWebScript"
+            ]
+        }
+    }
+```
